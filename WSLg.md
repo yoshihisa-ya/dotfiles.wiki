@@ -1,4 +1,3 @@
-## Setup WSLg
 Windows 10 もしくは Windows 11 の WSLg で、 Arch Linux を利用し、 rxvt-unicode ターミナル環境を作成します。
 日本語入力 ibus-skk, 仮想マシンマネージャ virt-manager も含まれます。
 ネイティブ Linux が利用できない環境向けです。
